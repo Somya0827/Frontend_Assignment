@@ -75,11 +75,11 @@ const JobSwipeContainer: React.FC = () => {
       {/* Swipe Legend */}
       <div className="flex gap-12 mt-8">
         <div className="flex flex-col items-center">
-          <div className="w-12 h-12 rounded-full border-2 border-red-200 flex items-center justify-center text-red-500">✕</div>
+          <div onClick={() => handleSwipe('left')} className="w-12 h-12 rounded-full border-2 border-red-200 flex items-center justify-center text-red-500">✕</div>
           <span className="text-[10px] uppercase font-bold text-slate-400 mt-2">Skip</span>
         </div>
         <div className="flex flex-col items-center">
-          <div className="w-12 h-12 rounded-full border-2 border-emerald-200 flex items-center justify-center text-emerald-500">♥</div>
+          <div onClick={() => handleSwipe('right')} className="w-12 h-12 rounded-full border-2 border-emerald-200 flex items-center justify-center text-emerald-500">♥</div>
           <span className="text-[10px] uppercase font-bold text-slate-400 mt-2">Apply</span>
         </div>
       </div>
